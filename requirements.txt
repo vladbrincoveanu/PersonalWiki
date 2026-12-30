@@ -8,7 +8,7 @@ nltk==3.10.3
 docling==2.126.0
 fastembed==0.8.0
 lancedb==0.20.0
-pyarrow==23.0.1
+pyarrow==26.0.1
 requests==2.34.2
 python-frontmatter==1.3.0
 python-dotenv==1.2.3
